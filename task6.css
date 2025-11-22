@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-image: linear-gradient(to right, purple,white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    border: 2px solid black;
+    background-image: linear-gradient(to right,yellow,red);
+    height: 500px;
+    width: 550px;
+    border: none;
+    box-shadow: 2px 4px gray;
+    border-radius: 10px;
+    position: relative;
+}
+#bur{
+    height: 400px;
+    width: 300px;
+    position: absolute;
+    bottom: 0px;
+    right: 10px;
+    z-index: 1;
+
+
+}
+#ju{
+    height: 500px;
+    width: 500px;
+    position: absolute;
+    bottom: 0px;
+    right: 35px;
+    z-index: 2;
+}
